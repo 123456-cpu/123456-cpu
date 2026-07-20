@@ -1,16 +1,13 @@
-## Hi there 👋
+# Xuan Wang
 
-<!--
-**123456-cpu/123456-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. in Communications Engineering at Nanyang Technological University.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Large Language Models, Multi-Agent Systems, Retrieval-Augmented Generation, and AI Agents.
+
+## Contact
+
+Email: [w874898281@gmail.com](mailto:w874898281@gmail.com)
+
+ORCID: https://orcid.org/0009-0002-3602-3813
